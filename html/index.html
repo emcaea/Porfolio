@@ -27,12 +27,42 @@
 <link href="https://fonts.googleapis.com/css2?family=Jockey+One&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
 
+  <style>
+    .museum-navigation {
+      gap: 0.45rem;
+    }
+
+    .museum-navigation a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0.35rem 0.75rem;
+      border: 1px solid currentColor;
+      border-radius: 0.3rem;
+    }
+
+    .museum-navigation a[aria-current="page"] {
+      font-weight: 700;
+    }
+
+    .museum-navigation a:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: 3px;
+    }
+  </style>
 </head>
 
 <body>
   <header class="site-header">
     <a class="brand" href="../html/index.html">Emma Earl</a>
-    <nav aria-label="Main navigation"><a href="../html/index.html">Museum</a> <a href="../html/about.html">About</a> <a href="../html/sculptures.html">Sculptures</a> <a href="../html/websites.html">Websites</a> <a href="../html/traditional.html">Traditional Art</a> <a href="../html/digital.html">Digital Art</a></nav>
+    <nav class="museum-navigation" aria-label="Museum navigation">
+      <a href="./" aria-current="page">Museum</a>
+      <a href="about.html">About</a>
+      <a href="sculptures.html">Sculptures</a>
+      <a href="websites.html">Websites</a>
+      <a href="traditional.html">Traditional Art</a>
+      <a href="digital.html">Digital Art</a>
+    </nav>
   </header>
   <main class="museum-home">
     <h1>Emma Earl</h1>
