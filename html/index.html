@@ -16,42 +16,57 @@
   <link rel="icon" href="./hp.jpg">
   <!-- Place favicon.ico in the root directory -->
 
-  <link rel="stylesheet" href="css/normalize.css">
-  <link rel="stylesheet" href="css/main.css">
-  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="../css/normalize.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <script src="../js/main.js" defer></script>
 
   <meta name="theme-color" content="#fafafa">
+  
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jockey+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
-  <!-- Place your site's HTML here -->
-   <header class="site-header">
-    <a class="brand" href="index.html">Emma Earl</a>
-    <nav aria-label="Main navigation"><a href="index.html">Museum</a> <a href="sculptures.html">Sculptures</a> <a href="websites.html">Websites</a> <a href="traditional.html">Traditional Art</a> <a href="digital.html">Digital Art</a></nav>
+  <header class="site-header">
+    <a class="brand" href="../html/index.html">Emma Earl</a>
+    <nav aria-label="Main navigation"><a href="../html/index.html">Museum</a> <a href="../html/about.html">About</a> <a href="../html/sculptures.html">Sculptures</a> <a href="../html/websites.html">Websites</a> <a href="../html/traditional.html">Traditional Art</a> <a href="../html/digital.html">Digital Art</a></nav>
   </header>
-  <main>
+  <main class="museum-home">
     <h1>Emma Earl</h1>
     <p class="alias">Online as JustcallmeDawn</p>
-    <div class="exhibits">
-      <a class="exhibit" href="../html/sculptures.html">
-        <span class="icon" aria-hidden="true">🗿</span>
-        <span class="pedestal">Sculptures</span>
-      </a>
-      <a class="exhibit" href="../html/websites.html">
-        <span class="icon" aria-hidden="true">🖥️</span>
-        <span class="pedestal">Websites</span>
-      </a>
-      <a class="exhibit" href="../html/traditional.html">
-        <span class="icon easel" aria-hidden="true"><i></i></span>
-        <span class="pedestal">Traditional Art</span>
-      </a>
-      <a class="exhibit" href="../html/digital.html">
-        <span class="icon tablet" aria-hidden="true"><i></i></span>
-        <span class="pedestal">Digital Art</span>
-      </a>
+    <div class="museum-frame">
+      <div class="exhibits">
+        <img class="museum-photo" src="../img/museum.jpg" alt="" width="1024" height="586">
+        <a class="exhibit exhibit-sculptures" href="../html/sculptures.html">
+          <span class="icon" aria-hidden="true">
+            <img src="../img/sculpture.png" alt="Sculpture" width="100" height="100">
+          </span>
+          <span class="exhibit-label">SCULPTURE</span>
+        </a>
+        <a class="exhibit exhibit-websites" href="../html/websites.html">
+          <span class="icon" aria-hidden="true">
+            <img src="../img/computer.png" alt="Websites" width="100" height="100">
+          </span>
+          <span class="exhibit-label">WEBSITES</span>
+        </a>
+        <a class="exhibit exhibit-about" href="../html/about.html">
+          <span class="icon" aria-hidden="true">
+            <img class="portrait-frame" src="../img/me.jpeg" alt="" width="2048" height="1536">
+          </span>
+          <span class="exhibit-label">ABOUT</span>
+        </a>
+        <a class="exhibit exhibit-traditional" href="../html/traditional.html">
+          <span aria-hidden="true"> <img src="../img/easel.png" alt="Traditional Art" width="100" height="100"> </span>
+          <span class="exhibit-label">TRADITIONAL</span>
+        </a>
+        <a class="exhibit exhibit-digital" href="../html/digital.html">
+          <span aria-hidden="true"> <img src="../img/pentablet.png" alt="Digital Art" width="100" height="100"> </span>
+          <span class="exhibit-label">DIGITAL</span>
+        </a>
+      </div>
     </div>
   </main>
 </body>
