@@ -3,8 +3,8 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Responsive Layouts</title>
-  <meta name="description" content="This site will serve as the hub for many sub responsive layouts">
+  <title>Museum Porfolio Emma Earl</title>
+  <meta name="description" content="This site will serve as a reference porfolio for Emma Earl.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta property="og:title" content="">
@@ -18,6 +18,7 @@
 
   <link rel="stylesheet" href="css/normalize.css">
   <link rel="stylesheet" href="css/main.css">
+  <script src="main.js" defer></script>
 
   <meta name="theme-color" content="#fafafa">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,30 +28,31 @@
 
 <body>
   <!-- Place your site's HTML here -->
-   <header>
-    <img class="logo" src="./hp.jpg" alt="">
-    <nav>
-      <a href="./index.html">Home</a>
-      <a href="./about.html">About</a>
-      <a href="./contact.html">Contact</a>
-    </nav>
+   <header class="site-header">
+    <a class="brand" href="index.html">Emma Earl</a>
+    <nav aria-label="Main navigation"><a href="index.html">Museum</a> <a href="sculptures.html">Sculptures</a> <a href="websites.html">Websites</a> <a href="traditional.html">Traditional Art</a> <a href="digital.html">Digital Art</a></nav>
   </header>
   <main>
-    <div class="bg-img">
-      <div class="turkey-wrapper">
-        <h1 class="title">Harry Potter Fan Club</h1>
-      </div>
-    </div>
-    <div class="turkey-wrapper">
-      <p>Alohamora wand elf parchment, Wingardium Leviosa hippogriff, house dementors betrayal. Holly, Snape centaur portkey ghost Hermione spell bezoar Scabbers. Peruvian-Night-Powder werewolf, Dobby pear-tickle half-moon-glasses, Knight-Bus. Padfoot snargaluff seeker: Hagrid broomstick mischief managed. Snitch Fluffy rock-cake, 9 ¾ dress robes I must not tell lies. Mudbloods yew pumpkin juice phials Ravenclaw’s Diadem 10 galleons Thieves Downfall. Ministry-of-Magic mimubulus mimbletonia Pigwidgeon knut phoenix feather other minister Azkaban. Hedwig Daily Prophet treacle tart full-moon Ollivanders You-Know-Who cursed. Fawkes maze raw-steak Voldemort Goblin Wars snitch Forbidden forest grindylows wool socks.</p>
-      <a href="https://www.harrypotter.com/news/discover-your-hogwarts-house-on-wizarding-world" target="_blank">
-        <img src="./img/Harrypotter.webp" alt="">
+    <h1>Emma Earl</h1>
+    <p class="alias">Online as JustcallmeDawn</p>
+    <div class="exhibits">
+      <a class="exhibit" href="../html/sculptures.html">
+        <span class="icon" aria-hidden="true">🗿</span>
+        <span class="pedestal">Sculptures</span>
+      </a>
+      <a class="exhibit" href="../html/websites.html">
+        <span class="icon" aria-hidden="true">🖥️</span>
+        <span class="pedestal">Websites</span>
+      </a>
+      <a class="exhibit" href="../html/traditional.html">
+        <span class="icon easel" aria-hidden="true"><i></i></span>
+        <span class="pedestal">Traditional Art</span>
+      </a>
+      <a class="exhibit" href="../html/digital.html">
+        <span class="icon tablet" aria-hidden="true"><i></i></span>
+        <span class="pedestal">Digital Art</span>
       </a>
     </div>
-    <div class="bg-img no-word-bg-img home-bg-img"></div>
   </main>
-
-  <script src="js/main.js"></script>
 </body>
-
 </html>

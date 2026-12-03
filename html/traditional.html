@@ -1,0 +1,91 @@
+<!doctype html>
+<html class="no-js" lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Museum Porfolio Emma Earl</title>
+  <meta name="description" content="This site will serve as a reference porfolio for Emma Earl.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta property="og:title" content="">
+  <meta property="og:type" content="">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="icon" href="./hp.jpg">
+  <!-- Place favicon.ico in the root directory -->
+
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/main.css">
+  <script src="main.js" defer></script>
+
+  <meta name="theme-color" content="#fafafa">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">Emma Earl</a>
+    <nav aria-label="Main navigation"><a href="index.html">Museum</a> <a href="sculptures.html">Sculptures</a> <a href="websites.html">Websites</a> <a href="traditional.html" aria-current="page">Traditional Art</a> <a href="digital.html">Digital Art</a></nav>
+  </header>
+  <main>
+    <h1>Traditional Art</h1>
+    <nav class="sections" aria-label="Traditional Art sections"><a href="#charcoal">Charcoal</a> <a href="#paintings">Paintings</a></nav>
+    <section id="charcoal" aria-label="Charcoal">
+      <h2>Charcoal</h2>
+      <!-- Copy an entire artwork button to add a piece.
+           Replace its span with <img src="your-photo.jpg" alt="Description of the image">.
+           Edit data-title and data-description to update the plaque. -->
+      <div class="gallery">
+        <button class="artwork" type="button" aria-haspopup="dialog"
+                data-title="Charcoal showcase 1" data-description="Add the medium, year, and description here.">
+          <span class="placeholder">Image placeholder</span>
+        </button>
+        <button class="artwork" type="button" aria-haspopup="dialog"
+                data-title="Charcoal showcase 2" data-description="Add the medium, year, and description here.">
+          <span class="placeholder">Image placeholder</span>
+        </button>
+        <button class="artwork" type="button" aria-haspopup="dialog"
+                data-title="Charcoal showcase 3" data-description="Add the medium, year, and description here.">
+          <span class="placeholder">Image placeholder</span>
+        </button>
+      </div>
+    </section>
+    <section id="paintings" aria-label="Paintings">
+      <h2>Paintings</h2>
+      <!-- Copy an entire artwork button to add a piece.
+           Replace its span with <img src="your-photo.jpg" alt="Description of the image">.
+           Edit data-title and data-description to update the plaque. -->
+      <div class="gallery">
+        <button class="artwork" type="button" aria-haspopup="dialog"
+                data-title="Paintings showcase 1" data-description="Add the medium, year, and description here.">
+          <span class="placeholder">Image placeholder</span>
+        </button>
+        <button class="artwork" type="button" aria-haspopup="dialog"
+                data-title="Paintings showcase 2" data-description="Add the medium, year, and description here.">
+          <span class="placeholder">Image placeholder</span>
+        </button>
+        <button class="artwork" type="button" aria-haspopup="dialog"
+                data-title="Paintings showcase 3" data-description="Add the medium, year, and description here.">
+          <span class="placeholder">Image placeholder</span>
+        </button>
+      </div>
+    </section>
+
+    <dialog id="art-dialog" aria-labelledby="art-title">
+      <div class="art-view">
+        <form method="dialog"><button autofocus type="submit">Close</button></form>
+        <div class="large-art"></div>
+        <div class="plaque">
+          <h2 id="art-title"></h2>
+          <p id="art-description"></p>
+          <a id="project-link" hidden>Visit website</a>
+        </div>
+      </div>
+    </dialog>
+  </main>
+</body>
+</html>
