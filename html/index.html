@@ -28,32 +28,67 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
 
   <style>
+    .museum-header {
+      align-items: center;
+      gap: 0.5rem 1.5rem;
+      padding: 0.65rem clamp(1rem, 5vw, 4rem);
+      color: #38271e;
+      background: #fff4df;
+      border-bottom: 1px solid #aa7955;
+      box-shadow: 0 3px 12px #38271e20;
+    }
+
+    .museum-header .brand {
+      font-size: 1.55rem;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+    }
+
     .museum-navigation {
-      gap: 0.45rem;
+      gap: 0.15rem 0.4rem;
     }
 
     .museum-navigation a {
       display: inline-flex;
       align-items: center;
       min-height: 44px;
-      padding: 0.35rem 0.75rem;
-      border: 1px solid currentColor;
-      border-radius: 0.3rem;
+      padding: 0 0.7rem;
+      border-bottom: 2px solid transparent;
+      font: 500 0.9rem/1.4 system-ui, sans-serif;
+      text-decoration: none;
+    }
+
+    .museum-navigation a:hover {
+      background: #f5e3c9;
+      text-decoration: none;
     }
 
     .museum-navigation a[aria-current="page"] {
+      border-color: #8b471e;
+      color: #713918;
       font-weight: 700;
+      text-decoration: none;
     }
 
     .museum-navigation a:focus-visible {
-      outline: 2px solid currentColor;
-      outline-offset: 3px;
+      outline-offset: 2px;
+    }
+
+    @media (max-width: 700px) {
+      .museum-navigation {
+        width: 100%;
+        border-top: 1px solid #dfc8a9;
+      }
+
+      .museum-navigation a {
+        padding-inline: 0.55rem;
+      }
     }
   </style>
 </head>
 
 <body>
-  <header class="site-header">
+  <header class="site-header museum-header">
     <a class="brand" href="../html/index.html">Emma Earl</a>
     <nav class="museum-navigation" aria-label="Museum navigation">
       <a href="./" aria-current="page">Museum</a>
